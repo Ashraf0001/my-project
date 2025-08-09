@@ -1,0 +1,13 @@
+[project]
+name = "test-uv-dir"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=6.30.1",
+    "keras>=3.11.1",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+    "rich>=14.1.0",
+]
